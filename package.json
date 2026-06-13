@@ -1,0 +1,19 @@
+{
+  "name": "javascript-backend-1",
+  "version": "1.0.0",
+  "description": "this is my first backen project",
+  "keywords": [
+    "node"
+  ],
+  "license": "ISC",
+  "author": "shrijeetadas",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": " node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
